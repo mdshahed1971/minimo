@@ -1,0 +1,222 @@
+*{
+    margin: 0;
+    padding: 0;
+}
+/* minimo start */
+.minimo{
+   margin-bottom: 90px;
+}
+.banner{
+   display: flex;
+   justify-content: space-around;
+   margin-top: 40px;
+}
+.b-content ul{
+   display: flex;
+   list-style: none;
+   gap: 15px;
+   text-transform: uppercase;
+}
+.b-content ul a{
+   text-decoration: none;
+   color: #626262;
+   padding: 5px 10px;
+   font-weight: 500;
+}
+.ban-img{
+   text-align: center;
+   font-size: 300px;
+}
+/* minimo end */
+/* photodiary start */
+.photodiary{ 
+   margin-left: 100px;
+   margin-bottom: 100px;
+}
+.photodiary h1{
+   margin-top: 20px;
+   margin-bottom: 30px;
+   color: #626262;
+   font-size: 30px;
+   font-weight: 400;
+}
+.photodiary p{
+   margin-bottom: 40px;
+   color: #626262;
+}
+.photodiary h4{
+   text-transform: uppercase;
+   font-size: 14px;
+   font-weight: 300;
+   color: #b4ad9e;
+}
+.leave p{
+   text-transform: uppercase;
+   font-size: 14px;
+   font-weight: 300;
+   color: #b4ad9e;
+}
+/* photodiary end */
+/* lifestyle start */
+.lifestyle{
+   display: flex;
+   justify-content: center;
+   gap: 40px;
+   margin-bottom: 30px;
+}
+.lifestyle-content{
+    box-shadow: 10px 10px 30px;
+    border-radius: 7px;
+}
+.lifestyle-content img{
+   width: 500px;
+}
+.lifestyle-content h4{
+   padding: 15px;
+   font-size: 14px;
+   font-weight: 300;
+   color: #b4ad9e;
+   margin-top: 5px;
+}
+.lifestyle-content h1{
+   padding: 15px;
+   font-size: 30px;
+   font-weight: 400;
+   margin-top: 10px;
+   margin-bottom: 16px;
+   color: #626262;
+}
+.lifestyle-content p{
+   padding: 15px;
+   color: #626262;
+   margin-bottom: 40px;
+}
+/* lifestyle end */
+/* dream start */
+.dream{
+   display: flex;
+   justify-content: center;
+   gap: 40px;
+   margin-bottom: 90px;
+}
+.dream-content{
+   box-shadow: 10px 10px 30px;
+   border-radius: 7px;
+}
+.dream-content img{
+   width: 500px;
+}
+.dream-content h4{
+   padding: 15px;
+   font-size: 14px;
+   font-weight: 300;
+   color: #b4ad9e;
+   margin-top: 5px;
+}
+.dream-content h1{
+   padding: 15px;
+   font-size: 30px;
+   font-weight: 400;
+   margin-top: 10px;
+   margin-bottom: 16px;
+   color: #626262;
+}
+.dream-content p{
+   padding: 15px;
+   color: #626262;
+   margin-bottom: 40px;
+}
+/* dream end */
+/* newsletter start */
+.newsletter{
+   text-align: center;
+   margin-bottom: 50px;
+   background-color: #f0f0f0;
+   padding: 80px;
+}
+.newsletter h1{
+   font-size: 30px;
+   font-weight: 400;
+   color: #333333;
+}
+.run{
+   display: flex;
+   justify-content: space-evenly;
+   margin-top: 40px;
+}
+.run p{
+   color: #6c757d;
+   font-size: 16px;
+   font-weight: 500;
+}
+/* newsletter end */
+/* winter start */
+.winter{
+   display: flex;
+   justify-content: center;
+   gap: 40px;
+   margin-bottom: 90px;
+}
+.winter-content{
+   box-shadow: 10px 10px 30px;
+   border-radius: 7px;
+}
+.winter-content img{
+   width: 500px;
+}
+.winter-content h4{
+   padding: 15px;
+   font-size: 14px;
+   font-weight: 300;
+   color: #b4ad9e;
+   margin-top: 5px;
+}
+.winter-content h1{
+   padding: 15px;
+   font-size: 30px;
+   font-weight: 400;
+   margin-top: 10px;
+   margin-bottom: 16px;
+   color: #626262;
+}
+.winter-content p{
+   padding: 15px;
+   color: #626262;
+   margin-bottom: 40px;
+}
+/* winter end */
+/* load-more start */
+.load-more{
+   text-align: center;
+   margin-bottom: 100px;
+}
+.load-more a{
+   text-decoration: none;
+   padding: 20px 30px;
+   color: #6c757d;
+   font-size: 20px;
+   font-weight: 400;
+   transition: .7s;
+   border-radius: 7px;
+   border-color:3px solid black;
+}
+.load-more a:hover{
+   background-color: #6c757d;
+   color: white;
+}
+/* load-more end */
+/* footer start */
+footer{
+   display: flex;
+   justify-content: center;
+   gap: 20px;
+   background-color:#f0f0f0;
+   padding: 40px;
+}
+footer a{
+   color: #626262;
+   text-decoration: none;
+   font-size: 18px;
+   font-weight: 400;
+}
+/* footer end */
